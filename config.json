@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cartcelete",
+        "uuid": 4773235,
+        "checksum": "32pcqn"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
